@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Varshitha T S</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        .profile-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 100px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .skill-item {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: var(--transition);
+        }
+        .skill-item:hover {
+            transform: translateY(-5px);
+            background: var(--primary);
+            color: var(--white);
+        }
+        .skill-item i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        .skill-item:hover i {
+            color: var(--white);
+        }
+        .lang-list {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1rem;
+        }
+        .lang-badge {
+            background: var(--primary-light);
+            color: var(--white);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">VARSHITHA<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certification.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-btn" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="margin-top: 10rem;">
+        <section class="about-section">
+            <div class="about-grid">
+                <div class="profile-card">
+                    <img src="teddy,image.jpeg" alt="Varshitha" style="width: 100%; border-radius: 15px; margin-bottom: 1.5rem;">
+                    <h3>Varshitha T S</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">BCA Student</p>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">"I consider myself a responsible and orderly person. I am looking forward to my first work experience."</p>
+                    <div class="lang-list">
+                        <span class="lang-badge">English</span>
+                        <span class="lang-badge">Kannada</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="tagline">My Story</span>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Passionate about <span>Technology</span> and Learning</h2>
+                    <p>I am Varshitha T S, a Bachelor of Computer Application student currently studying at Tumkur University. My journey in technology started with a curiosity about how digital systems work, which led me to pursue a degree in computer applications.</p>
+                    <p style="margin-top: 1rem;">I have built a solid foundation in programming languages like Java, Python, and C. I am constantly exploring new technologies and methodologies to stay updated in this ever-evolving field. My goal is to leverage my skills to create impactful digital solutions.</p>
+                    
+                    <h3 style="margin-top: 3rem;">Core Competencies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-java"></i>
+                            <h4>Java</h4>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <h4>Python</h4>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <h4>C Programming</h4>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <h4>Web Dev</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Varshitha T S. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
